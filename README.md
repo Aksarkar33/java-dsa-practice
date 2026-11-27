@@ -2,7 +2,7 @@
 
 Tracking my DSA prep for backend developer roles - Java-focused, pattern-driven approach.
 
-## Progress: 2/100
+## Progress: 21/100
 
 | Pattern              | Solved | Target |
 |-----------------------|--------|--------|
